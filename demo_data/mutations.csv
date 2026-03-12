@@ -1,0 +1,11 @@
+mutation,region
+HA:K145N,antigenic_site
+HA:D190E,binding_site
+HA:G225D,binding_site
+NA:R292K,active_site
+NA:H274Y,active_site
+PB2:E627K,surface
+NP:R384G,buried
+M2:S31N,transmembrane
+NS1:D92E,unknown
+HA:T131I,antigenic_site
